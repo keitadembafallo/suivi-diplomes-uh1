@@ -249,6 +249,7 @@ class DiplomeWorkflowTest extends TestCase
                 && $job->data[0] instanceof DiplomePretRetrait
                 && $job->data[0]->diplomeId === $diplome->id;
         });
+        Queue::assertCount(1);
 
         Mail::assertNotSent(DiplomePretRetraitMail::class);
     }
@@ -368,10 +369,10 @@ class DiplomeWorkflowTest extends TestCase
                 $values = collect($statistics)->pluck('value', 'label');
 
                 return $values['Total diplomes'] === 4
-                    && $values['A signer'] === 1
                     && $values['Signes par le doyen'] === 2
                     && $values['Transmis presidence'] === 1;
-            });
+            })
+            ->assertViewHas('priorityItems', fn (array $items) => collect($items)->pluck('value', 'label')['A signer'] === 1);
     }
 
     public function test_president_statistics_cover_all_etablissements_in_his_university(): void

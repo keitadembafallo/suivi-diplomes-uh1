@@ -2,9 +2,6 @@
 
 namespace App\Providers;
 
-use App\Events\DiplomePretRetrait;
-use App\Listeners\SendDiplomePretRetraitEmail;
-use Illuminate\Support\Facades\Event;
 use Illuminate\Support\ServiceProvider;
 use Yajra\DataTables\Facades\DataTables;
 
@@ -25,6 +22,6 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        Event::listen(DiplomePretRetrait::class, SendDiplomePretRetraitEmail::class);
+        // Les listeners de app/Listeners sont enregistrés automatiquement par Laravel.
     }
 }

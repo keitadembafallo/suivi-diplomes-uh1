@@ -2,7 +2,7 @@
 
 Application web de gestion et de suivi des diplômes de l'Université Hassan 1er. Elle accompagne chaque diplôme depuis son import jusqu'à sa remise à l'étudiant, en passant par les vérifications et signatures de l'établissement et de la présidence. Chaque étape est enregistrée avec son auteur et sa date.
 
-![Tableau de bord d'un agent de scolarité](docs/screenshots/tableau-de-bord.png)
+![Tableau de bord d'un agent de scolarité](captures-visualisation/07-dashboard-scolarite-page-complete.png)
 
 ## Fonctionnalités
 
@@ -16,9 +16,18 @@ Application web de gestion et de suivi des diplômes de l'Université Hassan 1er
 
 | Gestion des diplômes | Espace étudiant |
 | --- | --- |
-| ![Liste des diplômes](docs/screenshots/gestion-diplomes.png) | ![Historique côté étudiant](docs/screenshots/espace-etudiant.png) |
+| ![Liste des diplômes](captures-visualisation/08-gestion-diplomes.png) | ![Historique côté étudiant](captures-visualisation/10-espace-etudiant-page-complete.png) |
 
-![Import Excel](docs/screenshots/import-excel.png)
+![Import Excel](captures-visualisation/09-import-excel-formulaire.png)
+
+Toutes les captures sont regroupées dans le dossier [`captures-visualisation/`](captures-visualisation). On y trouve aussi :
+
+- [Page d'accueil](captures-visualisation/01-accueil.png)
+- [Tableau de bord du super administrateur](captures-visualisation/02-dashboard-admin.png)
+- [Liste des diplômes de la scolarité](captures-visualisation/03-dashboard-scolarite.png)
+- [Fiche d'un diplôme et son historique](captures-visualisation/04-fiche-diplome-historique.png)
+- [Aperçu d'un import Excel](captures-visualisation/05-import-excel-apercu.png)
+- [Espace étudiant](captures-visualisation/06-espace-etudiant.png)
 
 Toutes les données visibles sur les captures sont fictives.
 
@@ -135,7 +144,8 @@ app/Exports/, app/Imports/       Fichiers Excel et CSV
 database/seeders/                Données de démonstration
 public/assets/                   Template d'administration, bibliothèques tierces et images
 resources/views/roles/           Espaces de chaque rôle
-docs/                            Conventions du frontend et captures d'écran
+docs/                            Conventions du frontend
+captures-visualisation/          Captures d'écran de l'application
 ```
 
 ## Direction frontend
